@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f4f7fb;
+}
+
+.card {
+	border: none;
+	border-radius: 12px;
+}
+
+.card-header {
+	border-radius: 12px 12px 0 0 !important;
+}
+
+.form-control {
+	padding: 10px;
+}
+
+.btn {
+	border-radius: 7px;
+}
+
+h1, h2, h3, h4, h5 {
+	font-weight: 600;
+}
