@@ -15,7 +15,14 @@
 <link rel="stylesheet" href="css/style.css">
 
 </head>
+<%
+    response.setHeader("Cache-Control",
+        "no-cache, no-store, must-revalidate");
 
+    response.setHeader("Pragma", "no-cache");
+
+    response.setDateHeader("Expires", 0);
+%>
 <body class="bg-light">
 
 	<div class="container mt-5">
